@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Zaryab Zulfiqar 👋
 
-<!--
-**hellozervexy-creator/hellozervexy-creator** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Founder & CEO of [Zervexy](https://zervexy.com)** — a digital marketing agency based in Lahore, Pakistan.
 
-Here are some ideas to get you started:
+I help brands grow with measurable paid media and creative: **Meta Ads, TikTok Ads, lead generation, social media marketing, content strategy, video editing, graphic design, web development, corporate shoot videography and SEO.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📖 Book
+Author of **_The Modern Media Buyer_** (ISBN 9798153576893) — a practical guide to buying media measured by business outcomes, not vanity metrics.
+
+### 🔗 Links
+- 🌐 Agency: https://zervexy.com
+- 👤 Founder profile: https://zervexy.com/zaryab-zulfiqar
+- 📧 Email: hellozervexy@gmail.com
+- 📍 Lahore, Pakistan
+
+### 📫 Reach me
+- Ask me about Meta Ads, TikTok Ads, lead generation, content strategy and SEO.
+- How to reach me: hellozervexy@gmail.com or https://zervexy.com/zaryab-zulfiqar
